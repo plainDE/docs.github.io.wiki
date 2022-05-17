@@ -1,1 +1,0 @@
-To install plainDE on Arch Linux you just need to install `plainde-meta` AUR package
