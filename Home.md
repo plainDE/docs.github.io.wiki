@@ -1,4 +1,4 @@
-Welcome to the docs wiki!
+Welcome to plainDE wiki!
 
 Here you can read about plainDE project.
 
