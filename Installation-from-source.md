@@ -1,4 +1,4 @@
-To install plainDE from source code you need to install following dependencies:
+To install plainDE from source you need to install following dependencies:
 - `qt6-base`
 - `noto-fonts-emoji`
 - `polkit`
