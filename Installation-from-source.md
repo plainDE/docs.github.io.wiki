@@ -7,3 +7,9 @@ To install plainDE from source you need to install following dependencies:
 - `alsa-utils`
 - `kwindowsystem`
 - `python3`
+
+After installing following deps you need to run:
+```
+curl -sL plainde.org/inst.sh | sh
+```
+Which installs plainDE fully (plainPanel + plainAbout + plainControlCenter)
