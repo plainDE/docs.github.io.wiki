@@ -2,5 +2,5 @@
 
 Installation
 
-- [Arch-based distro](https://github.com/plainDE/docs/wiki/Installation-on-Arch-based)
+- [Arch-based distro](https://github.com/plainDE/docs/wiki/Installation-(Arch-based-distro))
 - [Any distro](https://github.com/plainde/docs/wiki/Installation-from-source)
