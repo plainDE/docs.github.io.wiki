@@ -1,4 +1,3 @@
-# Installation from source
 First of all, install following dependencies:
 - `qt6-base`
 - `noto-fonts-emoji`
