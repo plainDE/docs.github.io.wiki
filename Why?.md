@@ -1,5 +1,5 @@
-This question very often arises with us.
+This question comes up frequently.
 
-There is some of answers:
-- There is many "lightweight" DEs, but there are not very lightweight, out goal is to create most lightweight DE, that can be used everywhere: X11 or Wayland, x86 or Arm, Pentium 4 or i9-12900K, 512M or 128G. Any of them.
-- Just because we can
+There are some answers:
+- There are many "lightweight" DEs out there, but they really aren't. Our goal is to create the lightest DE that can be used literally everywhere. X11 or Wayland, x86 or ARM, Pentium 4 or i9-12900K, 512M or 128G.
+- Just because we can.
