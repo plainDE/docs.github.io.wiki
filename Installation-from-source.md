@@ -3,7 +3,10 @@ Firstly, install the following dependencies:
 | Distro | List of dependencies |
 |---|---|
 | Arch Linux | `git qt6-base xorg noto-fonts-emoji polkit ttf-opensans make alsa-utils kwindowsystem python3 xcompmgr`|
-| Debian 11+ / Ubuntu 22.04+ | `git g++ qt6-base-dev fonts-noto-color-emoji make alsa-utils libkf5windowsystem-dev python3 xorg xcompmgr libxkbcommon-x11-dev` |
+| Debian 11+ / Ubuntu 22.04+ | `git g++ qt6-base-dev xorg fonts-noto-color-emoji make alsa-utils libkf5windowsystem-dev python3 xcompmgr libxkbcommon-x11-dev` |
+| Fedora 36 | `git qt6-qtbase-devel xorg-x11-server-Xorg google-noto-emoji-fonts make alsa-utils kf5-kwindowsystem-devel xcompmgr` |
+
+**Note** Fedora is not tested yet.
 
 After installing dependencies run
 
